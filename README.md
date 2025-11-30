@@ -70,81 +70,65 @@ Example console messages:
 
 ---
 
-# 🧩 Part III (Optional) — Secure Boot Verification
-This section simulates a simplified version of **Secure Boot** to verify firmware integrity.
 
-### ✔ Activities:
-- Store a SHA-256 hash of the simulated firmware  
-- Compute a hash on "boot"  
-- Compare hashes  
-
-### ✔ Boot Result:
-- If hashes match → **BOOT ALLOWED**  
-- If tampered → **BOOT REFUSED**  
-
-This demonstrates the concept of a **root of trust** and firmware integrity checks.
+This demonstrates lifecycle-based IoT security principles.
 
 ---
 
 # ▶️ How to Run the Notebook
 1. Open Google Colab: https://colab.research.google.com  
-2. Upload the file:
+2. Upload the notebook file:
 IoT_Security_Duaa_balfas_22202041040_ipynb.ipynb
-3. Install required libraries:
+3. Install required library:
 ```bash
 !pip install pycryptodome
-4.Run cells in order (Runtime → Run all).
 
-5.View and screenshot the output for PDF submission.
+4.Run all cells (Runtime → Run all).
 
-📸 Required Screenshots (for the final PDF)
+5.Capture required screenshots for your final PDF submission.
 
-Your submitted PDF must include:
+Required Screenshots (for the final PDF)
 
-Sensor data before encryption
+Your PDF report should include:
 
-Encrypted payload (nonce, ciphertext, tag)
+Before-encryption sensor data
+
+AES encrypted payload (nonce + ciphertext + tag)
 
 Decrypted sensor data
 
 Lifecycle event logs
 
-Secure boot verification (optional)
-
 Handwritten answers (Q1–Q25)
 
 📤 Submission Instructions
 
-As required by the assignment:
+According to the assignment guidelines:
 
-Export notebook outputs + handwritten answers into one PDF.
+Export notebook output + handwritten answers into one PDF file
 
-Upload your notebook to your GitHub repository.
+Upload the notebook to GitHub
 
 Email the PDF + GitHub link to: info@ahmedabuamer.com
 
 Include:
 
-Full name
+Student Name
 
-Enrollment number
+Enrollment Number
 
-Mobile number
+Mobile Number
 
-GitHub repository link
+GitHub Repository Link
 
-Final Notes
+✔ Final Notes
 
-This repository demonstrates:
+This project demonstrates:
 
-Understanding of IoT vulnerabilities
+IoT device data protection using AES-GCM
 
-Lightweight cryptography (AES-GCM)
+Understanding of embedded system security lifecycle
 
-Secure device lifecycle modeling
+Proper logging & simulation of IoT processes
 
-Basic firmware integrity verification
-
-The work aligns fully with Assignment STIS_05 requirements.
-
-
+This work aligns fully with Assignment STIS_05 requirements.
